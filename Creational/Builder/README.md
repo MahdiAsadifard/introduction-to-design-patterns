@@ -12,3 +12,6 @@ flowchart LR
 
 > 🟢 **BENEFIT**<br/>
 > Build complex objects step by step
+
+[![Watch the video](https://img.youtube.com/vi/vHTH3IgvYCA/hqdefault.jpg)](https://youtu.be/vHTH3IgvYCA?si=tAkWkOMgyy_G7Xbu)
+
